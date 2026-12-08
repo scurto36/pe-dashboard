@@ -3636,7 +3636,7 @@
     },
     {
       "date": "2026-12-08",
-      "ttmPE": 13.85,
+      "ttmPE": 14.19,
       "fwdPE": 14.60506,
       "pegTTM": 0.45429,
       "evEbitdaTTM": 10.7478,
@@ -3651,7 +3651,7 @@
       "week52Low": 110.22,
       "peCrossCheck": {
         "fhTTMPE": 13.5976,
-        "divergence": 0.018,
+        "divergence": 0.042,
         "flagged": false
       }
     }
@@ -5264,6 +5264,10 @@
     {
       "date": "2026-12-07",
       "pe": 14.06
+    },
+    {
+      "date": "2026-12-08",
+      "pe": 14.39
     }
   ]
 }
