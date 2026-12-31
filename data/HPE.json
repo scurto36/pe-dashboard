@@ -3436,6 +3436,27 @@
         "divergence": 0.031,
         "flagged": false
       }
+    },
+    {
+      "date": "2026-12-31",
+      "ttmPE": 14.93,
+      "fwdPE": 11.71989,
+      "pegTTM": 0.72639,
+      "evEbitdaTTM": 12.2373,
+      "epsGrowthTTMYoy": null,
+      "epsGrowth3Y": 25.86,
+      "revenueGrowthTTM": 36.28,
+      "grossMarginTTM": 37.85,
+      "netProfitMarginTTM": 9.48,
+      "roeTTM": 17.03,
+      "beta": 1.557735,
+      "week52High": 73.56,
+      "week52Low": 19.84,
+      "peCrossCheck": {
+        "fhTTMPE": 14.5492,
+        "divergence": 0.026,
+        "flagged": false
+      }
     }
   ],
   "rollingPE": [
@@ -4626,6 +4647,10 @@
     {
       "date": "2026-12-30",
       "pe": 16.1
+    },
+    {
+      "date": "2026-12-31",
+      "pe": 15.75
     }
   ]
 }
