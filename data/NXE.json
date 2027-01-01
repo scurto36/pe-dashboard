@@ -3230,6 +3230,23 @@
       "week52High": 18.91,
       "week52Low": 9.12,
       "peCrossCheck": null
+    },
+    {
+      "date": "2027-01-01",
+      "ttmPE": null,
+      "fwdPE": null,
+      "pegTTM": null,
+      "evEbitdaTTM": 64.8628,
+      "epsGrowthTTMYoy": null,
+      "epsGrowth3Y": null,
+      "revenueGrowthTTM": null,
+      "grossMarginTTM": null,
+      "netProfitMarginTTM": null,
+      "roeTTM": -8.02,
+      "beta": 1.7733158,
+      "week52High": 18.91,
+      "week52Low": 9.12,
+      "peCrossCheck": null
     }
   ],
   "rollingPE": []
